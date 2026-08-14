@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  ztechai-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ztechai-voice-web
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - NEXT_PUBLIC_SITE_URL=https://voice.ztechai.us
+      - NEXT_PUBLIC_CAL_BOOKING_URL=https://cal.com/ztechai/15min
+      - CONTACT_EMAIL=info@ztechai.us
+      - CONTACT_PHONE=+1 (321) 499-8752
